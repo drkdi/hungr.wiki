@@ -40,3 +40,4 @@ MVP List
 * Add imbed sound link to soundcloud, spotify
 * Edit posts // implement in post?
 * Implement hashtags to categorize posts
+* RNG wallpapers for login page and order of posts
