@@ -3,7 +3,7 @@
 ```js
 {
   entities: {
-    hungr: {
+    posts: {
       1: {
         id: 1,
         body: "<img>",
@@ -33,18 +33,18 @@
         id: 11,
         username: "gordon",
         icon: 'https://imgur.//'
-        authoredHungrIds: [1, 3],
+        authoredPostIds: [1, 3],
         authoredComments: [1,2,3],
-        likedHungrIds: [1],
+        likedPostIds: [1],
         
       },
       25: {
         id: 25,
         username: "guy fieri",
         icon: 'https://imgur.//',
-        authoredHungrIds: [2],
+        authoredPostIds: [2],
         authoredComments: [1,2,3],
-        likedHungrIds: [1, 3],
+        likedPostIds: [1, 3],
       }
     }
   },
