@@ -10,19 +10,19 @@ MVP List
 * Users can use a demo login to try the site
 * Users can only view specific hungrs without logging in
 
-### 3. Nav Bar
-* Can do nav bar related actions 
-* Can add a hungr based on different types, image, gif, or text(quote, text)
-
-### 4. Posts
+### 3. Posts
 * Logged in users can create hungrs (image/text)
 * Used later in (6) Index
 * Logged in users can edit existing hungrs
 
-### 5. Likes / Comments
+### 4. Likes / Comments
 * Logged in users can comment on hungrs
 * Logged in users can 'like' hungrs
 * The like count is displayed for each hungr
+
+### 5. Nav Bar
+* Can do nav bar related actions 
+* Can add a hungr based on different types, image, gif, or text(quote, text)
  
 ### 6. Index
 * Users will see an index of all hungrs when logged in
